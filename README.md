@@ -32,6 +32,8 @@ kiezvet-website/
 ├── kontakt.html        Contact, hours, directions, contact form
 ├── impressum.html      Legal notice (template)
 ├── datenschutz.html    Privacy policy (template)
+├── ratgeber*.html      Ratgeber overview + 3 articles
+├── en/                 English version (10 pages, same design), e.g. kiezvet.de/en/
 └── assets/
     ├── css/fonts.css   Self-hosted fonts (no Google requests – GDPR)
     ├── css/styles.css  All styles, organised in numbered sections
@@ -55,6 +57,31 @@ kiezvet-website/
 5. **24h clinics** on `notfall.html`: add verified names, addresses and phone numbers.
 6. **Photos**: currently borrowed from UrbanVet. Replace the files in `assets/img/` with the same file names to swap them.
 
+## English version
+
+The `en/` folder holds the English pages. Each page has a German twin:
+
+| German | English |
+|---|---|
+| `index.html` | `en/index.html` |
+| `leistungen.html` | `en/services.html` |
+| `ueber-mich.html` | `en/about.html` |
+| `termin.html` | `en/book.html` |
+| `notfall.html` | `en/emergency.html` |
+| `kontakt.html` | `en/contact.html` |
+| `ratgeber.html` | `en/advice.html` |
+| `ratgeber-katze-stressfrei-zum-tierarzt.html` | `en/cat-vet-visit-without-stress.html` |
+| `ratgeber-zecken-hund-berlin.html` | `en/ticks-dogs-berlin.html` |
+| `ratgeber-silvester-angst-hund-katze.html` | `en/new-years-eve-fireworks-pets.html` |
+
+- The **DE / EN** button in the top bar switches to the same page in the other language.
+- Phone numbers, address and opening hours come from `assets/js/config.js`, so both languages update together.
+  The texts JavaScript writes (open/closed status, weekdays, booking steps, form errors) are in `TEXT` in `main.js` and `T` in `booking.js`.
+- Placeholders in the English pages use English brackets, e.g. `[Dr. First Name Last Name]`, `[X] years`. Search `en/` for `[` too.
+- Impressum and Datenschutz exist in German only (that is what German law requires); the English footer links to them.
+- **When you change text on a German page, change its English twin as well.**
+- Every pair is linked with `hreflang` tags and in `sitemap.xml`, so Google shows German searchers the German page and English searchers the English one.
+
 ## SEO
 
 | Page | Main keyword |
@@ -65,6 +92,9 @@ kiezvet-website/
 | `termin.html` | Tierarzt Termin online Kreuzberg |
 | `notfall.html` | Tierarzt Notdienst / Notfall Kreuzberg |
 | `kontakt.html` | Tierarzt Mehringdamm / Gneisenaustraße |
+| `en/index.html` | English-speaking vet Berlin / Kreuzberg |
+| `en/services.html` | vet vaccinations Berlin, moving to Berlin with a pet |
+| `en/emergency.html` | emergency vet Kreuzberg / Berlin |
 
 - Every page has its own title (≤ 60 characters), meta description (≤ 155), canonical URL, Open Graph tags and exactly one H1.
 - Structured data (JSON-LD): `VeterinaryCare` on index + kontakt, `BreadcrumbList` on subpages, `FAQPage` on leistungen.

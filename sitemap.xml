@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kiezvet.de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -9,30 +12,45 @@
   </url>
   <url>
     <loc>https://kiezvet.de/leistungen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/leistungen.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kiezvet.de/termin.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/termin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/book.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/termin.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kiezvet.de/notfall.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/notfall.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/emergency.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/notfall.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kiezvet.de/kontakt.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/kontakt.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kiezvet.de/ueber-mich.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ueber-mich.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ueber-mich.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -40,12 +58,18 @@
   </url>
   <url>
     <loc>https://kiezvet.de/ratgeber.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ratgeber.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/advice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ratgeber.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kiezvet.de/ratgeber-katze-stressfrei-zum-tierarzt.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ratgeber-katze-stressfrei-zum-tierarzt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/cat-vet-visit-without-stress.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ratgeber-katze-stressfrei-zum-tierarzt.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
@@ -53,6 +77,9 @@
   </url>
   <url>
     <loc>https://kiezvet.de/ratgeber-zecken-hund-berlin.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ratgeber-zecken-hund-berlin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/ticks-dogs-berlin.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ratgeber-zecken-hund-berlin.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
@@ -60,9 +87,82 @@
   </url>
   <url>
     <loc>https://kiezvet.de/ratgeber-silvester-angst-hund-katze.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ratgeber-silvester-angst-hund-katze.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/new-years-eve-fireworks-pets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ratgeber-silvester-angst-hund-katze.html"/>
     <lastmod>2026-11-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://kiezvet.de/assets/img/angstfrei-hund.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/leistungen.html"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ueber-mich.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ueber-mich.html"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/termin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/book.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/termin.html"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/emergency.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/notfall.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/emergency.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/notfall.html"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/kontakt.html"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/advice.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ratgeber.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/advice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ratgeber.html"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/cat-vet-visit-without-stress.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ratgeber-katze-stressfrei-zum-tierarzt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/cat-vet-visit-without-stress.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ratgeber-katze-stressfrei-zum-tierarzt.html"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/ticks-dogs-berlin.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ratgeber-zecken-hund-berlin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/ticks-dogs-berlin.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ratgeber-zecken-hund-berlin.html"/>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kiezvet.de/en/new-years-eve-fireworks-pets.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kiezvet.de/ratgeber-silvester-angst-hund-katze.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kiezvet.de/en/new-years-eve-fireworks-pets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kiezvet.de/ratgeber-silvester-angst-hund-katze.html"/>
+    <lastmod>2026-11-12</lastmod>
   </url>
 </urlset>
