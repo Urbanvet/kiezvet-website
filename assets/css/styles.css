@@ -10,9 +10,9 @@
 /* 1. Design tokens ------------------------------------------------------- */
 :root {
   /* Colour – derived from the logo (copper, sage, cream) */
-  --copper-700: #a8582f;   /* buttons, links (AA on cream and with white text) */
-  --copper-600: #b8673e;   /* bright copper: large headings, wordmark, icons only (3:1) */
-  --copper-800: #8e4627;   /* hover, text on light copper */
+  --copper-700: #ac5234;   /* buttons, links (AA on cream and with white text) */
+  --copper-600: #bc5e40;   /* bright copper: large headings, wordmark, icons only (3:1) */
+  --copper-800: #8f412b;   /* hover, text on light copper */
   --copper-500: #c27e5f;   /* logo copper: lines, numbers, frames only */
   --copper-300: #e3a587;   /* accent on dark moss */
   --copper-100: #f3e4d9;
