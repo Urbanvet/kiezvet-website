@@ -16,10 +16,10 @@
   --copper-500: #c27e5f;   /* logo copper: lines, numbers, frames only */
   --copper-300: #e3a587;   /* accent on dark moss */
   --copper-100: #f3e4d9;
-  --sage-500: #a3ad94;
-  --sage-200: #d9ddcf;
-  --sage-100: #e4e8dc;
-  --sage-700: #56634a;     /* eyebrows, labels */
+  --sage-500: #9b9985;   /* logo green 155,153,133 */
+  --sage-200: #d7d6ce;
+  --sage-100: #e6e6e0;
+  --sage-700: #5d5c50;     /* eyebrows, labels */
   --moss-700: #3e4a37;     /* utility bar, dark band */
   --moss-800: #2f382a;     /* footer */
   --cream: #f6f0e9;        /* page background */
