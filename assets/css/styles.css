@@ -300,6 +300,11 @@ a.card:hover { border-color: var(--copper-500); transform: translateY(-2px); col
 .form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
 
 .booking { background: var(--linen); border: 1px solid var(--line); border-radius: 24px; padding: var(--s-6); max-width: 760px; margin-inline: auto; }
+.booking--embed { max-width: 960px; }
+.booking-embed { border-radius: var(--radius-field); overflow: hidden; background: var(--white); }
+.booking-embed:empty { display: flex; align-items: center; justify-content: center; min-height: 160px; border: 1px dashed var(--line); background: transparent; }
+.booking-embed:empty::before { content: "Kalender wird geladen …"; color: var(--ink-muted); font-size: var(--fs-small); }
+.booking-embed iframe { display: block; width: 100%; border: 0; }
 .progress { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: var(--s-2); }
 .progress span { height: 4px; border-radius: 2px; background: var(--line); }
 .progress span.is-done { background: var(--copper-700); }

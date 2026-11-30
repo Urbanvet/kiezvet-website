@@ -89,7 +89,7 @@
         <li><a href="kontakt.html">Kontakt & Anfahrt</a></li>
       </ul>
     </nav>
-    <a class="btn btn--primary" href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener">Termin buchen</a>
+    <a class="btn btn--primary" href="termin.html">Termin buchen</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menü öffnen"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
   </div>
 </header>
@@ -104,11 +104,11 @@
 </section>
 <section class="section" style="padding-top:0">
   <div class="container">
-    <div class="booking stack">
+    <div class="booking booking--embed stack">
       <div class="alert-strip"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg><span><strong>Notfall?</strong> Bitte nicht online buchen, sondern sofort anrufen. <a href="notfall.html">Zur Notfallseite</a></span></div>
       <h2 style="font-size:1.75rem">Online-Terminbuchung</h2>
-      <p class="muted">Sie sehen alle freien Termine und buchen in wenigen Klicks. Die Buchung öffnet sich in einem neuen Fenster bei unserem Kalenderanbieter termin.vet.</p>
-      <div class="btn-row"><a class="btn btn--primary" href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener">Jetzt Termin buchen</a></div>
+      <div class="booking-embed" data-terminvet="urbanvet" data-mode="inline" data-width="100%" data-height="700" data-lang="de"></div>
+      <p class="small muted">Der Kalender lädt nicht? <a href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener">Termin direkt bei termin.vet buchen</a> oder anrufen: <a href="tel:+4915566909223" data-tel="practice" data-fill="phone">0155 6690 9223</a></p>
       <ul class="checklist checklist--single">
         <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span><strong>Katzen-Sprechstunde:</strong> donnerstags sind nur Katzen in der Praxis.</span></li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span><strong>Bitte mitbringen:</strong> Impfpass oder EU-Heimtierausweis, Vorbefunde und eine Liste aktueller Medikamente.</span></li>
@@ -141,7 +141,7 @@
         <ul>
           <li><a href="ueber-mich.html">Über mich</a></li>
           <li><a href="ratgeber.html">Ratgeber</a></li>
-          <li><a href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener">Termin buchen</a></li>
+          <li><a href="termin.html">Termin buchen</a></li>
           <li><a href="kontakt.html">Kontakt &amp; Anfahrt</a></li>
           <li><a href="notfall.html">Notfall</a></li>
         </ul>
@@ -161,11 +161,12 @@
 </footer>
 <nav class="mobile-bar" aria-label="Schnellzugriff">
   <a href="tel:+4915566909223" data-tel="practice"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Anrufen</a>
-  <a class="is-primary" href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>Termin</a>
+  <a class="is-primary" href="termin.html"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>Termin</a>
   <a class="is-alert" href="notfall.html"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>Notfall</a>
 </nav>
 
 <script src="assets/js/config.js?v=20261130" defer></script>
 <script src="assets/js/main.js?v=20261130" defer></script>
+<script src="https://www.termin.vet/includes/appointments/js/embed.js" defer></script>
 </body>
 </html>
