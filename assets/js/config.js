@@ -11,8 +11,8 @@ window.KIEZVET = {
     tel: "+4915566909223"             // used for tel: links, digits only
   },
   urbanvet: {
-    display: "[UrbanVet-Nummer]",     // [PLATZHALTER]
-    tel: "+4930000001",               // [PLATZHALTER]
+    display: "0171 64 94 610",
+    tel: "+491716494610",
     url: "https://urbanvet.de"
   },
   email: "info@kiezvet.de",
