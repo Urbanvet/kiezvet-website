@@ -112,7 +112,7 @@ The `en/` folder holds the English pages. Each page has a German twin:
 
 | Token | Value | Use |
 |---|---|---|
-| `--copper-700` | #A8582F | buttons, links |
+| `--copper-700` | #AC5234 | buttons, links |
 | `--copper-500` | #C27E5F | logo copper – lines and frames only |
 | `--sage-100` / `--sage-700` | #E4E8DC / #56634A | calm sections / labels |
 | `--cream` / `--linen` | #F6F0E9 / #FBF8F4 | page / cards |
