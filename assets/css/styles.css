@@ -266,7 +266,7 @@ a.card:hover { border-color: var(--copper-500); transform: translateY(-2px); col
   .frame--portrait { max-width: 400px; }
   .frame--stress { width: 100%; max-width: 420px; justify-self: center; }
 }
-.frame--stress img { object-position: 50% 35%; }
+.frame--stress img { object-position: 58% 0%; }
 .pos-hero { object-position: 45% 50%; }
 .pos-portrait { object-position: 59% 40%; }
 .pos-dog { object-position: 50% 40%; }
