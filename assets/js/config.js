@@ -16,10 +16,14 @@ window.KIEZVET = {
     url: "https://urbanvet.de"
   },
   email: "info@kiezvet.de",
-  address: "[Bergmannstraße XX], 10961 Berlin",
+  address: "Friesenstraße 5, 10965 Berlin",
+
+  /** true = the site shows "Nur nach Terminvereinbarung" instead of opening hours. */
+  byAppointment: true,
 
   /**
-   * Opening hours per weekday (0 = Sunday … 6 = Saturday).
+   * Appointment times per weekday (not shown on the site when byAppointment is true;
+   * used for online booking slots and the emergency page). Opening hours per weekday (0 = Sunday … 6 = Saturday).
    * null = closed. Times are 24h "HH:MM" in Berlin time.  [PLATZHALTER]
    */
   hours: {
@@ -34,7 +38,6 @@ window.KIEZVET = {
 
   /** Katzen-Sprechstunde: only cats in the practice during these times. [PLATZHALTER] */
   catHours: {
-    2: ["14:00", "16:00"],
     4: ["14:00", "16:00"]
   },
 
