@@ -1,6 +1,6 @@
 # KiezVet – Website
 
-Static website for KiezVet, the vet practice in the Bergmannkiez, Berlin-Kreuzberg.
+Static website for KiezVet, the vet practice in Berlin-Kreuzberg.
 Plain HTML, CSS and JavaScript. No framework, no build step, no cookies, no tracking.
 
 ## Run it locally
@@ -86,7 +86,7 @@ The `en/` folder holds the English pages. Each page has a German twin:
 
 | Page | Main keyword |
 |---|---|
-| `index.html` | Tierarzt Kreuzberg, Tierarzt Bergmannkiez |
+| `index.html` | Tierarzt Kreuzberg, Tierarzt Berlin |
 | `leistungen.html` | Impfung / Vorsorge / Blutuntersuchung Tierarzt Kreuzberg |
 | `ueber-mich.html` | Tierärztin Kreuzberg, English-speaking vet |
 | `termin.html` | Tierarzt Termin online Kreuzberg |
