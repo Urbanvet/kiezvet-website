@@ -16,6 +16,7 @@ window.KIEZVET = {
     url: "https://urbanvet.de"
   },
   email: "info@kiezvet.de",
+  bookingUrl: "https://www.termin.vet/urbanvet/termin_buchen/de",   // online booking (termin.vet calendar)
   address: "Friesenstraße 5, 10965 Berlin",
 
   /** true = the site shows "Nur nach Terminvereinbarung" instead of opening hours. */
