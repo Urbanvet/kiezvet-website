@@ -174,9 +174,9 @@ p { margin: 0; }
 .site-header { background: var(--linen); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
 .site-header .container { display: flex; align-items: center; gap: var(--s-5); height: var(--header-h); }
 .brand { display: flex; align-items: center; gap: var(--s-3); text-decoration: none; margin-right: auto; }
-.brand img { width: 60px; height: 60px; object-fit: cover; object-position: 50% 30%; border-radius: 8px; }
+.brand img { width: auto; height: 72px; object-fit: contain; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
-.brand-name { font-family: var(--font-display); font-weight: 600; font-size: 1.75rem; letter-spacing: 0.06em; color: var(--copper-600); }
+.brand-name { font-family: var(--font-display); font-weight: 600; font-size: 2.375rem; letter-spacing: 0.01em; color: var(--copper-600); }
 .brand-sub { font-size: 0.6875rem; letter-spacing: 0.32em; color: var(--sage-700); margin-top: 4px; font-weight: 700; }
 
 .main-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(1rem, 2.2vw, 2rem); }
@@ -351,7 +351,7 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
 .footer-col .footer-title { font-family: var(--font-body); font-size: var(--fs-eyebrow); letter-spacing: .2em; font-weight: 700; color: var(--linen); margin-bottom: var(--s-2); text-transform: uppercase; }
 .footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .footer-col a, .footer-bottom a { display: inline-flex; align-items: center; min-height: 40px; }
-.footer-brand { font-family: var(--font-display); font-weight: 600; font-size: 1.875rem; letter-spacing: .06em; color: var(--copper-300); }
+.footer-brand { font-family: var(--font-display); font-weight: 600; font-size: 2.25rem; letter-spacing: .01em; color: var(--copper-300); }
 .footer-bottom { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-6); border-top: 1px solid #4a5643; margin-top: var(--s-8); padding-top: var(--s-5); font-size: 0.8125rem; }
 .footer-bottom span:first-child { margin-right: auto; }
 
@@ -408,8 +408,8 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
   .utility-bar { font-size: 0.75rem; }
   .utility-bar a[data-tel] { display: none; }        /* the bottom bar already offers "Anrufen" */
   .site-header .btn--primary { display: none; }      /* the bottom bar already offers "Termin" */
-  .brand img { width: 44px; height: 44px; }
-  .brand-name { font-size: 1.5rem; }
+  .brand img { width: auto; height: 52px; }
+  .brand-name { font-size: 1.875rem; }
   .options--slots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .options--grid { grid-template-columns: repeat(auto-fit, minmax(88px, 1fr)); }
   .booking { padding: var(--s-5) var(--s-4); border-radius: 20px; }
