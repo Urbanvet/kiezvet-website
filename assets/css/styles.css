@@ -351,6 +351,9 @@ a.card:hover { border-color: var(--copper-500); transform: translateY(-2px); col
 .symptoms { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2) var(--s-5); }
 .symptoms li { display: flex; gap: var(--s-2); align-items: baseline; }
 .symptoms li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--alert); flex-shrink: 0; transform: translateY(-1px); }
+.poster { margin: var(--s-6) 0 0; max-width: 419px; }
+.poster img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.poster figcaption { margin-top: var(--s-2); }
 details.faq { background: var(--linen); border: 1px solid var(--line); border-radius: 16px; padding: var(--s-4) var(--s-5); }
 details.faq + details.faq { margin-top: var(--s-3); }
 details.faq summary { font-weight: 700; cursor: pointer; min-height: 32px; display: flex; align-items: center; }
