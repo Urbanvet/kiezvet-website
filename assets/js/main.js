@@ -21,7 +21,7 @@
     appts: "Appointments", byArrangement: "by arrangement", online: "Online", book: "Book an appointment", phone: "Phone", bookHref: "book.html",
     catDay: function (d) { return d + "s by appointment"; },
     required: "Please fill in this field.", privacy: "Please confirm the privacy notice.",
-    email: "Please enter a complete email address, e.g. name@example.com", tel: "Please enter a valid phone number.", sending: "Sending …"
+    email: "Please enter a complete email address, e.g. name@example.com", tel: "Please enter a valid phone number.", sending: "Opening your email …"
   } : {
     byAppt: "Nach Terminvereinbarung", openNow: "Jetzt geöffnet · heute bis ", closedNow: "Derzeit geschlossen", closed: "Geschlossen",
     opensToday: "Geschlossen · öffnet heute um ", opensTomorrow: "Geschlossen · öffnet morgen um ", opens: "Geschlossen · öffnet ", at: " um ", uhr: " Uhr",
@@ -29,7 +29,7 @@
     appts: "Termine", byArrangement: "nach Vereinbarung", online: "Online", book: "Termin buchen", phone: "Telefon", bookHref: "termin.html",
     catDay: function (d) { return d + "s nach Vereinbarung"; },
     required: "Bitte füllen Sie dieses Feld aus.", privacy: "Bitte bestätigen Sie die Datenschutzhinweise.",
-    email: "Bitte eine vollständige E-Mail-Adresse eingeben, z. B. name@beispiel.de", tel: "Bitte eine gültige Telefonnummer eingeben.", sending: "Wird gesendet …"
+    email: "Bitte eine vollständige E-Mail-Adresse eingeben, z. B. name@beispiel.de", tel: "Bitte eine gültige Telefonnummer eingeben.", sending: "E-Mail wird geöffnet …"
   };
   var DAY_ORDER = [1, 2, 3, 4, 5, 6, 0]; // Monday first
 
@@ -224,12 +224,17 @@
   }
 
   /**
-   * Sends form data. There is no backend in this static site:
-   * replace this function with a call to your form service or booking API.
+   * Sends form data. There is no backend in this static site: the contact form
+   * opens the visitor's own email program with the message ready to send to CFG.email.
+   * To send in the background instead, replace this with a form service (e.g. Formspree).
    */
   function sendForm(type, data) {
-    console.info("[KiezVet] " + type + " – data ready to send:", data);
-    return new Promise(function (resolve) { setTimeout(resolve, 400); });
+    if (type === "contact") {
+      var subject = (EN ? "Message via kiezvet.de from " : "Nachricht über kiezvet.de von ") + data.name;
+      var body = data.message + "\n\n" + data.name + "\n" + data.email;
+      window.location.href = "mailto:" + CFG.email + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    }
+    return new Promise(function (resolve) { setTimeout(resolve, 600); });
   }
 
   function initContactForm() {
