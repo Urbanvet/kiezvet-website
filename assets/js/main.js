@@ -81,14 +81,14 @@
   function renderStatus() {
     var s = practiceStatus();
     document.querySelectorAll("[data-open-status]").forEach(function (el) {
-      el.textContent = CFG.byAppointment ? "Nur nach Terminvereinbarung" : s.text;
+      el.textContent = CFG.byAppointment ? "Nach Terminvereinbarung" : s.text;
       var wrap = el.closest(".status");
       if (wrap) wrap.classList.toggle("is-closed", !CFG.byAppointment && !s.open);
     });
     document.querySelectorAll("[data-open-chip]").forEach(function (el) {
       if (CFG.byAppointment) {
         el.className = "chip chip--open";
-        el.innerHTML = '<span class="dot" aria-hidden="true"></span>Nur nach Terminvereinbarung';
+        el.innerHTML = '<span class="dot" aria-hidden="true"></span>Nach Terminvereinbarung';
         return;
       }
       el.className = "chip " + (s.open ? "chip--open" : "chip--closed");
@@ -103,7 +103,7 @@
   function renderHoursTables(today) {
     document.querySelectorAll("[data-hours-table]").forEach(function (table) {
       if (CFG.byAppointment) {
-        table.innerHTML = '<div class="hours-row"><span>Termine</span><span>nur nach Vereinbarung</span></div>' +
+        table.innerHTML = '<div class="hours-row"><span>Termine</span><span>nach Vereinbarung</span></div>' +
           '<div class="hours-row"><span>Online</span><a href="termin.html">Termin buchen</a></div>' +
           '<div class="hours-row"><span>Telefon</span><a href="tel:' + CFG.phone.tel + '">' + CFG.phone.display + '</a></div>';
         return;
