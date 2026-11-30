@@ -89,7 +89,7 @@
         <li><a href="kontakt.html">Kontakt & Anfahrt</a></li>
       </ul>
     </nav>
-    <a class="btn btn--primary" href="termin.html">Termin buchen</a>
+    <a class="btn btn--primary" href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener">Termin buchen</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menü öffnen"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
   </div>
 </header>
@@ -99,74 +99,20 @@
   <div class="container stack">
     <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> / Termin buchen</nav>
     <h1><span class="h1-kicker">Tierarzt in Kreuzberg</span> Termin buchen</h1>
-    <p class="lead">In drei Schritten zu Ihrem Termin. Lieber telefonisch? <a href="tel:+4915566909223" data-tel="practice" data-fill="phone">0155 6690 9223</a></p>
+    <p class="lead">Buchen Sie Ihren Termin direkt in unserem Online-Kalender. Lieber telefonisch? <a href="tel:+4915566909223" data-tel="practice" data-fill="phone">0155 6690 9223</a></p>
   </div>
 </section>
 <section class="section" style="padding-top:0">
   <div class="container">
-    <form class="booking" id="booking-form" novalidate>
-      <div class="progress" aria-hidden="true"><span></span><span></span><span></span></div>
-      <p class="small muted" id="step-label" aria-live="polite">Schritt 1 von 3</p>
-
-      <div class="alert-strip mt-4"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg><span><strong>Notfall?</strong> Bitte nicht online buchen, sondern sofort anrufen. <a href="notfall.html">Zur Notfallseite</a></span></div>
-
-      <div data-step="1" class="stack mt-4">
-        <fieldset>
-          <legend class="legend">Für welches Tier?</legend>
-          <div class="options options--grid"><label class="option"><input type="radio" name="pet" value="Hund"><span>Hund</span></label><label class="option"><input type="radio" name="pet" value="Katze"><span>Katze</span></label><label class="option"><input type="radio" name="pet" value="Kleintier"><span>Kleintier</span></label></div>
-        </fieldset>
-        <fieldset>
-          <legend class="legend">Was ist der Anlass?</legend>
-          <div class="options"><label class="option"><input type="radio" name="reason" value="Impfung"><span>Impfung</span></label><label class="option"><input type="radio" name="reason" value="Vorsorge"><span>Vorsorge</span></label><label class="option"><input type="radio" name="reason" value="Krank / Beschwerden"><span>Krank / Beschwerden</span></label><label class="option"><input type="radio" name="reason" value="Kontrolle"><span>Kontrolle</span></label><label class="option"><input type="radio" name="reason" value="Blutuntersuchung"><span>Blutuntersuchung</span></label><label class="option"><input type="radio" name="reason" value="Beratung"><span>Beratung</span></label></div>
-        </fieldset>
-        <p class="field-error" data-step-error hidden role="alert">Bitte wählen Sie Tierart und Anlass.</p>
-      </div>
-
-      <div data-step="2" class="stack mt-4" hidden>
-        <fieldset>
-          <legend class="legend">Welcher Tag?</legend>
-          <div class="options options--days" id="days"></div>
-        </fieldset>
-        <fieldset>
-          <legend class="legend">Welche Uhrzeit?</legend>
-          <div class="options--slots" id="slots"></div>
-        </fieldset>
-        <p class="small muted" id="cat-hint" hidden>Kupferfarben umrandet: Katzen-Sprechstunde am Donnerstag. Zu diesen Zeiten sind nur Katzen in der Praxis.</p>
-        <p class="field-error" data-step-error hidden role="alert">Bitte wählen Sie eine Uhrzeit.</p>
-      </div>
-
-      <div data-step="3" class="stack mt-4" hidden>
-        <h2 style="font-size:1.75rem">Ihre Kontaktdaten</h2>
-        <div class="form-row">
-          <div class="field"><label for="b-name">Ihr Name</label><input id="b-name" name="name" autocomplete="name" required></div>
-          <div class="field"><label for="b-pet">Name Ihres Tieres</label><input id="b-pet" name="petName" required></div>
-        </div>
-        <div class="form-row">
-          <div class="field"><label for="b-mail">E-Mail</label><input id="b-mail" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="b-tel">Telefon</label><input id="b-tel" name="phone" type="tel" autocomplete="tel" required></div>
-        </div>
-        <div class="field"><label for="b-note">Kurze Beschreibung (optional)</label><textarea id="b-note" name="note" placeholder="Seit wann bestehen die Beschwerden? Nimmt Ihr Tier Medikamente?"></textarea></div>
-        <label class="check"><input type="checkbox" name="newPatient" value="ja"> <span>Mein Tier ist zum ersten Mal bei KiezVet.</span></label>
-        <label class="check"><input type="checkbox" name="privacy" value="ja" required> <span>Ich habe die <a href="datenschutz.html">Datenschutzhinweise</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Terminvergabe einverstanden.</span></label>
-      </div>
-
-      <div class="booking-nav">
-        <button class="btn btn--secondary" type="button" id="booking-back" hidden>Zurück</button>
-        <button class="btn btn--primary" type="button" id="booking-next" style="margin-left:auto">Weiter</button>
-      </div>
-    </form>
-
-    <div class="booking stack center" id="booking-done" hidden>
-      <span class="success-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
-      <h2 tabindex="-1">Vielen Dank für Ihre Anfrage</h2>
-      <div class="summary" style="text-align:left;width:100%">
-        <span id="sum-what"></span>
-        <span class="big" id="sum-when"></span>
-        <span class="small muted">KiezVet · <span data-fill="address">Friesenstraße 5, 10965 Berlin</span></span>
-      </div>
-      <p class="muted">Sie erhalten eine Bestätigung an <strong id="sum-mail"></strong>. Bitte bringen Sie Impfpass oder EU-Heimtierausweis mit.</p>
-      <p class="muted" id="new-patient-hint" hidden>Für Ihren ersten Besuch: Vorbefunde und eine Liste aktueller Medikamente helfen mir sehr.</p>
-      <a class="link-arrow" href="index.html">Zur Startseite</a>
+    <div class="booking stack">
+      <div class="alert-strip"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg><span><strong>Notfall?</strong> Bitte nicht online buchen, sondern sofort anrufen. <a href="notfall.html">Zur Notfallseite</a></span></div>
+      <h2 style="font-size:1.75rem">Online-Terminbuchung</h2>
+      <p class="muted">Sie sehen alle freien Termine und buchen in wenigen Klicks. Die Buchung öffnet sich in einem neuen Fenster bei unserem Kalenderanbieter termin.vet.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener">Jetzt Termin buchen</a></div>
+      <ul class="checklist checklist--single">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span><strong>Katzen-Sprechstunde:</strong> donnerstags sind nur Katzen in der Praxis.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span><strong>Bitte mitbringen:</strong> Impfpass oder EU-Heimtierausweis, Vorbefunde und eine Liste aktueller Medikamente.</span></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -195,7 +141,7 @@
         <ul>
           <li><a href="ueber-mich.html">Über mich</a></li>
           <li><a href="ratgeber.html">Ratgeber</a></li>
-          <li><a href="termin.html">Termin buchen</a></li>
+          <li><a href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener">Termin buchen</a></li>
           <li><a href="kontakt.html">Kontakt &amp; Anfahrt</a></li>
           <li><a href="notfall.html">Notfall</a></li>
         </ul>
@@ -215,12 +161,11 @@
 </footer>
 <nav class="mobile-bar" aria-label="Schnellzugriff">
   <a href="tel:+4915566909223" data-tel="practice"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Anrufen</a>
-  <a class="is-primary" href="termin.html"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>Termin</a>
+  <a class="is-primary" href="https://www.termin.vet/urbanvet/termin_buchen/de" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>Termin</a>
   <a class="is-alert" href="notfall.html"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>Notfall</a>
 </nav>
 
 <script src="assets/js/config.js?v=20261130" defer></script>
 <script src="assets/js/main.js?v=20261130" defer></script>
-<script src="assets/js/booking.js?v=20261130" defer></script>
 </body>
 </html>

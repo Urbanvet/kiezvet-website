@@ -27,7 +27,7 @@ kiezvet-website/
 ├── index.html          Startseite
 ├── leistungen.html     Leistungen (incl. "ab 2027" card)
 ├── ueber-mich.html     Über mich
-├── termin.html         Online booking (3 steps)
+├── termin.html         Booking page (button to the termin.vet calendar)
 ├── notfall.html        Emergency page – shows practice or UrbanVet depending on the time
 ├── kontakt.html        Contact, hours, directions, contact form
 ├── impressum.html      Legal notice (template)
@@ -39,7 +39,6 @@ kiezvet-website/
     ├── css/styles.css  All styles, organised in numbered sections
     ├── js/config.js    ← practice data: phone numbers, opening hours, cat hours
     ├── js/main.js      Navigation, open/closed status, hours tables, forms
-    ├── js/booking.js   Booking flow
     ├── fonts/          Cormorant Garamond + Manrope (woff2)
     └── img/            Logo and photos
 ```
@@ -47,12 +46,12 @@ kiezvet-website/
 ## What to change before launch
 
 1. **`assets/js/config.js`**: real phone numbers, email, address, opening hours and Katzen-Sprechstunde times.
-   The header status ("Jetzt geöffnet"), all hours tables, the emergency page logic and the booking times read from here.
+   The header status, the appointment box, the emergency page logic and the booking link (`bookingUrl`) read from here.
 2. **Placeholders in the HTML**: search all files for `[` to find every placeholder (name, address, years of experience, clinic list, etc.).
    Also update the opening hours in the `application/ld+json` block in `index.html` (used by Google).
 3. **Forms**: there is no server. `sendForm()` in `assets/js/main.js` currently only logs the data to the browser console.
    Connect it to a form service (e.g. Formspree, Netlify Forms) or to your booking system's API.
-   In `assets/js/booking.js`, `getSlots()` generates times from the opening hours. Replace it with the real free slots from your booking system so patients can't pick a taken time.
+   Online booking runs on termin.vet: every "Termin buchen" button links to `https://www.termin.vet/urbanvet/termin_buchen/de`.
 4. **Impressum & Datenschutz**: the pages are templates. Have them completed and checked.
 5. **24h clinics** on `notfall.html`: add verified names, addresses and phone numbers.
 6. **Photos**: currently borrowed from UrbanVet. Replace the files in `assets/img/` with the same file names to swap them.
@@ -76,7 +75,7 @@ The `en/` folder holds the English pages. Each page has a German twin:
 
 - The **DE / EN** button in the top bar switches to the same page in the other language.
 - Phone numbers, address and opening hours come from `assets/js/config.js`, so both languages update together.
-  The texts JavaScript writes (open/closed status, weekdays, booking steps, form errors) are in `TEXT` in `main.js` and `T` in `booking.js`.
+  The texts JavaScript writes (open/closed status, weekdays, form errors) are in `TEXT` in `main.js`.
 - Placeholders in the English pages use English brackets, e.g. `[Dr. First Name Last Name]`, `[X] years`. Search `en/` for `[` too.
 - Impressum and Datenschutz exist in German only (that is what German law requires); the English footer links to them.
 - **When you change text on a German page, change its English twin as well.**

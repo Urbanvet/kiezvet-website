@@ -104,7 +104,7 @@
     document.querySelectorAll("[data-hours-table]").forEach(function (table) {
       if (CFG.byAppointment) {
         table.innerHTML = '<div class="hours-row"><span>Termine</span><span>nur nach Vereinbarung</span></div>' +
-          '<div class="hours-row"><span>Online</span><a href="termin.html">Termin buchen</a></div>' +
+          '<div class="hours-row"><span>Online</span><a href="' + CFG.bookingUrl + '" target="_blank" rel="noopener">Termin buchen</a></div>' +
           '<div class="hours-row"><span>Telefon</span><a href="tel:' + CFG.phone.tel + '">' + CFG.phone.display + '</a></div>';
         return;
       }
