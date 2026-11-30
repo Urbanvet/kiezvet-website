@@ -7,15 +7,15 @@ window.KIEZVET = {
   timeZone: "Europe/Berlin",
 
   phone: {
-    display: "030 · [XXX XX XX]",      // [PLATZHALTER] shown on the page
-    tel: "+4930000000"                // [PLATZHALTER] used for tel: links, digits only
+    display: "0155 6690 9223",       // shown on the page
+    tel: "+4915566909223"             // used for tel: links, digits only
   },
   urbanvet: {
     display: "[UrbanVet-Nummer]",     // [PLATZHALTER]
     tel: "+4930000001",               // [PLATZHALTER]
     url: "https://urbanvet.de"
   },
-  email: "praxis@kiezvet.de",         // [PLATZHALTER] check mailbox exists
+  email: "info@kiezvet.de",
   address: "[Bergmannstraße XX], 10961 Berlin",
 
   /**
