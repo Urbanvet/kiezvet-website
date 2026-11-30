@@ -10,7 +10,27 @@
   "use strict";
 
   var CFG = window.KIEZVET;
-  var DAY_NAMES = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+  var EN = document.documentElement.lang === "en";
+  var DAY_NAMES = EN ? ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+                     : ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+  /** All texts JavaScript writes, in German and English (picked by <html lang>). */
+  var TEXT = EN ? {
+    byAppt: "By appointment", openNow: "Open now · until ", closedNow: "Currently closed", closed: "Closed",
+    opensToday: "Closed · opens today at ", opensTomorrow: "Closed · opens tomorrow at ", opens: "Closed · opens ", at: " at ", uhr: "",
+    open: "Open now", today: " (today)", closedDay: "closed",
+    appts: "Appointments", byArrangement: "by arrangement", online: "Online", book: "Book an appointment", phone: "Phone", bookHref: "book.html",
+    catDay: function (d) { return d + "s by appointment"; },
+    required: "Please fill in this field.", privacy: "Please confirm the privacy notice.",
+    email: "Please enter a complete email address, e.g. name@example.com", tel: "Please enter a valid phone number.", sending: "Sending …"
+  } : {
+    byAppt: "Nach Terminvereinbarung", openNow: "Jetzt geöffnet · heute bis ", closedNow: "Derzeit geschlossen", closed: "Geschlossen",
+    opensToday: "Geschlossen · öffnet heute um ", opensTomorrow: "Geschlossen · öffnet morgen um ", opens: "Geschlossen · öffnet ", at: " um ", uhr: " Uhr",
+    open: "Jetzt geöffnet", today: " (heute)", closedDay: "geschlossen",
+    appts: "Termine", byArrangement: "nach Vereinbarung", online: "Online", book: "Termin buchen", phone: "Telefon", bookHref: "termin.html",
+    catDay: function (d) { return d + "s nach Vereinbarung"; },
+    required: "Bitte füllen Sie dieses Feld aus.", privacy: "Bitte bestätigen Sie die Datenschutzhinweise.",
+    email: "Bitte eine vollständige E-Mail-Adresse eingeben, z. B. name@beispiel.de", tel: "Bitte eine gültige Telefonnummer eingeben.", sending: "Wird gesendet …"
+  };
   var DAY_ORDER = [1, 2, 3, 4, 5, 6, 0]; // Monday first
 
   /* ---------- Time helpers (always Berlin time, whatever the visitor's zone) ---------- */
@@ -48,13 +68,13 @@
     var open = !!today && now.minutes >= toMinutes(today[0]) && now.minutes < toMinutes(today[1]);
     var text;
     if (open) {
-      text = "Jetzt geöffnet · heute bis " + today[1] + " Uhr";
+      text = TEXT.openNow + today[1] + TEXT.uhr;
     } else {
       var next = nextOpening(now);
-      if (!next) text = "Derzeit geschlossen";
-      else if (next.offset === 0) text = "Geschlossen · öffnet heute um " + next.time + " Uhr";
-      else if (next.offset === 1) text = "Geschlossen · öffnet morgen um " + next.time + " Uhr";
-      else text = "Geschlossen · öffnet " + DAY_NAMES[next.day] + " um " + next.time + " Uhr";
+      if (!next) text = TEXT.closedNow;
+      else if (next.offset === 0) text = TEXT.opensToday + next.time + TEXT.uhr;
+      else if (next.offset === 1) text = TEXT.opensTomorrow + next.time + TEXT.uhr;
+      else text = TEXT.opens + DAY_NAMES[next.day] + TEXT.at + next.time + TEXT.uhr;
     }
     return { open: open, text: text, day: now.day };
   }
@@ -81,18 +101,18 @@
   function renderStatus() {
     var s = practiceStatus();
     document.querySelectorAll("[data-open-status]").forEach(function (el) {
-      el.textContent = CFG.byAppointment ? "Nach Terminvereinbarung" : s.text;
+      el.textContent = CFG.byAppointment ? TEXT.byAppt : s.text;
       var wrap = el.closest(".status");
       if (wrap) wrap.classList.toggle("is-closed", !CFG.byAppointment && !s.open);
     });
     document.querySelectorAll("[data-open-chip]").forEach(function (el) {
       if (CFG.byAppointment) {
         el.className = "chip chip--open";
-        el.innerHTML = '<span class="dot" aria-hidden="true"></span>Nach Terminvereinbarung';
+        el.innerHTML = '<span class="dot" aria-hidden="true"></span>' + TEXT.byAppt;
         return;
       }
       el.className = "chip " + (s.open ? "chip--open" : "chip--closed");
-      el.innerHTML = '<span class="dot" aria-hidden="true"></span>' + (s.open ? "Jetzt geöffnet" : "Geschlossen");
+      el.innerHTML = '<span class="dot" aria-hidden="true"></span>' + (s.open ? TEXT.open : TEXT.closed);
     });
     // Emergency page: show the block that matches the current time
     document.querySelectorAll("[data-when-open]").forEach(function (el) { el.hidden = !s.open; });
@@ -103,9 +123,9 @@
   function renderHoursTables(today) {
     document.querySelectorAll("[data-hours-table]").forEach(function (table) {
       if (CFG.byAppointment) {
-        table.innerHTML = '<div class="hours-row"><span>Termine</span><span>nach Vereinbarung</span></div>' +
-          '<div class="hours-row"><span>Online</span><a href="termin.html">Termin buchen</a></div>' +
-          '<div class="hours-row"><span>Telefon</span><a href="tel:' + CFG.phone.tel + '">' + CFG.phone.display + '</a></div>';
+        table.innerHTML = '<div class="hours-row"><span>' + TEXT.appts + '</span><span>' + TEXT.byArrangement + '</span></div>' +
+          '<div class="hours-row"><span>' + TEXT.online + '</span><a href="' + TEXT.bookHref + '">' + TEXT.book + '</a></div>' +
+          '<div class="hours-row"><span>' + TEXT.phone + '</span><a href="tel:' + CFG.phone.tel + '">' + CFG.phone.display + '</a></div>';
         return;
       }
       table.innerHTML = "";
@@ -114,17 +134,17 @@
         var row = document.createElement("div");
         row.className = "hours-row" + (d === today ? " is-today" : "");
         var name = document.createElement("span");
-        name.textContent = DAY_NAMES[d] + (d === today ? " (heute)" : "");
+        name.textContent = DAY_NAMES[d] + (d === today ? TEXT.today : "");
         var time = document.createElement("span");
-        time.textContent = h ? h[0] + " – " + h[1] + " Uhr" : "geschlossen";
+        time.textContent = h ? h[0] + " – " + h[1] + TEXT.uhr : TEXT.closedDay;
         row.append(name, time);
         table.appendChild(row);
       });
     });
     document.querySelectorAll("[data-cat-hours]").forEach(function (el) {
       var list = Object.keys(CFG.catHours).map(function (d) {
-        return CFG.byAppointment ? DAY_NAMES[d] + "s nach Vereinbarung"
-          : DAY_NAMES[d] + " " + CFG.catHours[d][0] + "–" + CFG.catHours[d][1] + " Uhr";
+        return CFG.byAppointment ? TEXT.catDay(DAY_NAMES[d])
+          : DAY_NAMES[d] + " " + CFG.catHours[d][0] + "–" + CFG.catHours[d][1] + TEXT.uhr;
       });
       el.textContent = list.join(" · ");
     });
@@ -139,7 +159,7 @@
     function setOpen(open) {
       nav.classList.toggle("is-open", open);
       toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
+      toggle.setAttribute("aria-label", open ? (EN ? "Close menu" : "Menü schließen") : (EN ? "Open menu" : "Menü öffnen"));
     }
     toggle.addEventListener("click", function () { setOpen(!nav.classList.contains("is-open")); });
     document.addEventListener("keydown", function (e) {
@@ -173,11 +193,11 @@
       var msg = "";
       var value = input.type === "checkbox" ? input.checked : input.value.trim();
       if (input.required && !value) {
-        msg = input.type === "checkbox" ? "Bitte bestätigen Sie die Datenschutzhinweise." : "Bitte füllen Sie dieses Feld aus.";
+        msg = input.type === "checkbox" ? TEXT.privacy : TEXT.required;
       } else if (input.type === "email" && value && !EMAIL_RE.test(value)) {
-        msg = "Bitte eine vollständige E-Mail-Adresse eingeben, z. B. name@beispiel.de";
+        msg = TEXT.email;
       } else if (input.type === "tel" && value && value.replace(/\D/g, "").length < 6) {
-        msg = "Bitte eine gültige Telefonnummer eingeben.";
+        msg = TEXT.tel;
       }
       var err = field.querySelector(".field-error");
       if (msg) {
@@ -220,7 +240,7 @@
       if (!validateFields(form)) return;
       var btn = form.querySelector("button[type=submit]");
       btn.disabled = true;
-      btn.textContent = "Wird gesendet …";
+      btn.textContent = TEXT.sending;
       sendForm("contact", Object.fromEntries(new FormData(form))).then(function () {
         form.hidden = true;
         var ok = document.getElementById("contact-success");

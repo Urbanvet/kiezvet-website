@@ -72,10 +72,14 @@ The `en/` folder holds the English pages. Each page has a German twin:
 | `ratgeber-katze-stressfrei-zum-tierarzt.html` | `en/cat-vet-visit-without-stress.html` |
 | `ratgeber-zecken-hund-berlin.html` | `en/ticks-dogs-berlin.html` |
 | `ratgeber-silvester-angst-hund-katze.html` | `en/new-years-eve-fireworks-pets.html` |
+| `karriere.html` | `en/careers.html` |
+| `ratgeber-hausbesuch-vorbereiten.html` | `en/home-visit-preparation.html` (canonical: urbanvet.de/en/blog) |
+| `ratgeber-warnzeichen-hund-katze.html` | `en/warning-signs-dogs-cats.html` (canonical: urbanvet.de/en/blog) |
+| `ratgeber-notfall-haustier.html` | `en/pet-emergency-warning-signs.html` (canonical: urbanvet.de/en/blog) |
 
 - The **DE / EN** button in the top bar switches to the same page in the other language.
 - Phone numbers, address and opening hours come from `assets/js/config.js`, so both languages update together.
-  The texts JavaScript writes (open/closed status, weekdays, form errors) are in `TEXT` in `main.js`.
+  The texts JavaScript writes (status, weekdays, appointments box, form errors) are in `TEXT` in `main.js` (German and English, chosen by `<html lang>`).
 - Placeholders in the English pages use English brackets, e.g. `[Dr. First Name Last Name]`, `[X] years`. Search `en/` for `[` too.
 - Impressum and Datenschutz exist in German only (that is what German law requires); the English footer links to them.
 - **When you change text on a German page, change its English twin as well.**
