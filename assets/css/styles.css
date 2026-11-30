@@ -174,8 +174,8 @@ p { margin: 0; }
 .site-header { background: var(--linen); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
 .site-header .container { display: flex; align-items: center; gap: var(--s-5); height: var(--header-h); }
 .brand { display: flex; align-items: center; gap: var(--s-3); text-decoration: none; margin-right: auto; }
-.brand img { width: auto; height: 72px; object-fit: contain; }
-.brand-text { display: flex; flex-direction: column; line-height: 1; }
+.brand img { width: auto; height: 62px; object-fit: contain; }
+.brand-text { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1; }
 .brand-name { font-family: var(--font-display); font-weight: 600; font-size: 2.375rem; letter-spacing: 0.01em; color: var(--copper-600); }
 .brand-sub { font-size: 0.875rem; letter-spacing: 0.26em; color: var(--sage-700); margin-top: 6px; font-weight: 700; }
 
@@ -367,12 +367,13 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
 .site-header .btn { white-space: nowrap; }
 @media (min-width: 1001px) and (max-width: 1180px) {
   .main-nav ul { gap: 1rem; }
-  .brand img { height: 60px; }
+  .brand img { height: 56px; }
   .brand-name { font-size: 2rem; }
   .brand-sub { font-size: 0.75rem; letter-spacing: 0.2em; }
 }
 @media (max-width: 1000px) {
   :root { --header-h: 76px; }
+  .brand img { height: 56px; }
   .nav-toggle { display: inline-flex; }
   .main-nav {
     position: absolute; left: 0; right: 0; top: 100%; background: var(--linen);
@@ -415,7 +416,7 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
   .utility-bar { font-size: 0.75rem; }
   .utility-bar a[data-tel] { display: none; }        /* the bottom bar already offers "Anrufen" */
   .site-header .btn--primary { display: none; }      /* the bottom bar already offers "Termin" */
-  .brand img { width: auto; height: 52px; }
+  .brand img { width: auto; height: 46px; }
   .brand-name { font-size: 1.875rem; }
   .options--slots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .options--grid { grid-template-columns: repeat(auto-fit, minmax(88px, 1fr)); }
