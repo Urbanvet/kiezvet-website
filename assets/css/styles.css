@@ -10,8 +10,9 @@
 /* 1. Design tokens ------------------------------------------------------- */
 :root {
   /* Colour – derived from the logo (copper, sage, cream) */
-  --copper-700: #9a5636;   /* buttons, links (AA on cream and with white text) */
-  --copper-800: #7a4228;   /* hover, text on light copper */
+  --copper-700: #a8582f;   /* buttons, links (AA on cream and with white text) */
+  --copper-600: #b8673e;   /* bright copper: large headings, wordmark, icons only (3:1) */
+  --copper-800: #8e4627;   /* hover, text on light copper */
   --copper-500: #c27e5f;   /* logo copper: lines, numbers, frames only */
   --copper-300: #e3a587;   /* accent on dark moss */
   --copper-100: #f3e4d9;
@@ -106,7 +107,7 @@ button { font: inherit; cursor: pointer; }
 /* 4. Typography ---------------------------------------------------------- */
 h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.08; margin: 0; text-wrap: balance; overflow-wrap: break-word; hyphens: manual; }
 h1 { font-size: var(--fs-display); letter-spacing: -0.01em; line-height: 1.02; }
-h1 em { color: var(--copper-700); }
+h1 em { color: var(--copper-600); }
 .h1-kicker {
   display: block; margin-bottom: var(--s-5); font-family: var(--font-body); font-size: var(--fs-eyebrow);
   font-style: normal; font-weight: 700; letter-spacing: 0.28em; line-height: 1.5; text-transform: uppercase; color: var(--sage-700);
@@ -175,7 +176,7 @@ p { margin: 0; }
 .brand { display: flex; align-items: center; gap: var(--s-3); text-decoration: none; margin-right: auto; }
 .brand img { width: 60px; height: 60px; object-fit: cover; object-position: 50% 30%; border-radius: 8px; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
-.brand-name { font-family: var(--font-display); font-weight: 600; font-size: 1.75rem; letter-spacing: 0.06em; color: var(--copper-700); }
+.brand-name { font-family: var(--font-display); font-weight: 600; font-size: 1.75rem; letter-spacing: 0.06em; color: var(--copper-600); }
 .brand-sub { font-size: 0.6875rem; letter-spacing: 0.32em; color: var(--sage-700); margin-top: 4px; font-weight: 700; }
 
 .main-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(1rem, 2.2vw, 2rem); }
@@ -231,7 +232,7 @@ a.card:hover { border-color: var(--copper-500); transform: translateY(-2px); col
 .checklist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4) var(--s-6); }
 .checklist--single { grid-template-columns: minmax(0, 1fr); }
 .checklist li { display: flex; gap: var(--s-3); align-items: flex-start; }
-.checklist .icon { width: 22px; height: 22px; stroke: var(--copper-700); stroke-width: 2; margin-top: 2px; flex-shrink: 0; }
+.checklist .icon { width: 22px; height: 22px; stroke: var(--copper-600); stroke-width: 2; margin-top: 2px; flex-shrink: 0; }
 
 .steps { counter-reset: step; }
 .step { display: flex; flex-direction: column; gap: var(--s-3); border-top: 1.5px solid var(--copper-500); padding-top: var(--s-5); }
@@ -239,7 +240,7 @@ a.card:hover { border-color: var(--copper-500); transform: translateY(-2px); col
 .step h3 { font-family: var(--font-body); font-size: 1.25rem; font-weight: 700; }
 
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--s-4); border-top: 1px solid var(--line); padding-top: var(--s-5); }
-.fact-value { overflow-wrap: anywhere; font-family: var(--font-display); font-size: clamp(1.5rem, 1.2rem + 1vw, 1.875rem); font-weight: 600; color: var(--copper-700); line-height: 1.1; }
+.fact-value { overflow-wrap: anywhere; font-family: var(--font-display); font-size: clamp(1.5rem, 1.2rem + 1vw, 1.875rem); font-weight: 600; color: var(--copper-600); line-height: 1.1; }
 
 .post { display: flex; flex-direction: column; gap: var(--s-3); text-decoration: none; color: var(--ink); }
 .post:hover { color: var(--ink); }
