@@ -441,6 +441,7 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
   .site-header .btn--primary { display: none; }      /* the bottom bar already offers "Termin" */
   .brand img { width: auto; height: 46px; }
   .brand-name { font-size: 1.875rem; }
+  .brand-sub { display: none; }                     /* mobile: logo + KiezVet only */
   .options--slots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .options--grid { grid-template-columns: repeat(auto-fit, minmax(88px, 1fr)); }
   .booking { padding: var(--s-5) var(--s-4); border-radius: 20px; }
