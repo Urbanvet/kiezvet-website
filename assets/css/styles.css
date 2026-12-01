@@ -274,7 +274,7 @@ a.card:hover { border-color: var(--copper-500); transform: translateY(-2px); col
 .hero-media .float-card { bottom: -32px; }
 .frame--stress { aspect-ratio: 2 / 3; }
 .frame.frame--stress { max-width: 360px; margin-inline: auto; }
-.frame--stress img { object-position: 50% 50%; }
+.frame--stress img { object-position: 50% 50%; transform: scale(1.25); transform-origin: 45% 18%; }
 .pos-hero { object-position: 45% 50%; }
 .pos-portrait { object-position: 59% 40%; }
 .pos-dog { object-position: 50% 40%; }
