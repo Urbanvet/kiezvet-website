@@ -93,7 +93,7 @@
       var which = a.getAttribute("data-tel");
       a.href = "tel:" + (which === "urbanvet" ? CFG.urbanvet.tel : CFG.phone.tel);
     });
-    document.querySelectorAll("a[data-mail]").forEach(function (a) { a.href = "mailto:" + CFG.email; });
+    /* email shown as text only (no mailto links) */
   }
 
   /* ---------- Opening status and hours tables ---------- */
