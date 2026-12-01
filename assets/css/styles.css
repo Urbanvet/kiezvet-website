@@ -534,3 +534,5 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
 
 .em-box--primary .em-link { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .notice-band .body a { color: var(--copper-700); font-weight: 600; }
+.email { user-select: all; -webkit-user-select: all; }
+.booking .email { font-weight: 700; color: var(--ink); }
