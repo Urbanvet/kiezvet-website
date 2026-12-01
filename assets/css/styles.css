@@ -269,7 +269,7 @@ a.card:hover { border-color: var(--copper-500); transform: translateY(-2px); col
   .frame--portrait { max-width: 400px; }
   .frame--stress { width: 100%; max-width: 360px; justify-self: center; }
 }
-.frame--hero { border-radius: 24px; }
+.frame--hero { border-radius: 24px 24px 280px 280px; }
 .frame--hero img { object-position: 50% 0%; }
 .hero-media .float-card { bottom: -32px; }
 .frame--stress { aspect-ratio: 2 / 3; }
