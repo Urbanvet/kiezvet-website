@@ -349,8 +349,9 @@ a.card:hover { border-color: var(--copper-500); transform: translateY(-2px); col
 .em-decision { display: grid; gap: var(--s-4); }
 .em-box { border-radius: 24px; padding: var(--s-6); display: flex; flex-direction: column; gap: var(--s-4); align-items: flex-start; }
 .em-box--primary { background: var(--alert); color: var(--white); }
-.em-box--primary h2 { color: var(--white); font-size: clamp(1.75rem, 1.2rem + 2.4vw, 3.25rem); }
-.em-box--primary .phone { display: inline-flex; align-items: center; min-height: 48px; overflow-wrap: anywhere; font-family: var(--font-display); font-size: clamp(2.25rem, 6vw, 3.5rem); font-weight: 600; color: var(--white); text-decoration: none; line-height: 1; }
+.em-box--primary h2 { color: var(--white); font-size: var(--fs-h3); }
+.page-hero:has(.chip--alert) h1 { font-size: var(--fs-h2); }
+.em-box--primary .phone { display: inline-flex; align-items: center; min-height: 48px; overflow-wrap: anywhere; font-family: var(--font-display); font-size: 2.25rem; font-weight: 600; color: var(--white); text-decoration: none; line-height: 1; }
 .em-box--primary .btn { background: var(--white); color: var(--alert); }
 .em-box--secondary { background: var(--linen); border: 1px solid var(--line); }
 .symptoms { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2) var(--s-5); }
@@ -456,10 +457,10 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
   .booking { padding: var(--s-5) var(--s-4); border-radius: 20px; }
   .booking-nav .btn { flex: 1 1 auto; }
   .em-box { padding: var(--s-5); border-radius: 20px; gap: var(--s-3); }
-  .em-box--primary h2 { font-size: 1.5rem; }
-  .em-box--primary .phone { font-size: 2rem; }
+  .em-box h2 { font-size: 1.5rem !important; }
+  .em-box--primary .phone { font-size: 1.875rem; }
   .page-hero .chip--alert { display: none; }            /* emergency page: number above the fold */
-  .page-hero:has(.chip--alert) h1 { font-size: 2.25rem; }
+  .page-hero:has(.chip--alert) h1 { font-size: 2rem; }
   .eyebrow, .h1-kicker { letter-spacing: 0.2em; }
   .h1-kicker { margin-bottom: var(--s-4); }
   .float-card { padding: var(--s-3) var(--s-4); }
