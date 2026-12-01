@@ -55,7 +55,7 @@
 
   --container: 1240px;
   --gutter: 2rem;
-  --header-h: 88px;
+  --header-h: 100px;
 }
 
 /* 2. Base ----------------------------------------------------------------- */
@@ -174,10 +174,10 @@ p { margin: 0; }
 .site-header { background: var(--linen); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
 .site-header .container { display: flex; align-items: center; gap: var(--s-5); height: var(--header-h); }
 .brand { display: flex; align-items: center; gap: var(--s-3); text-decoration: none; margin-right: auto; }
-.brand img { width: auto; height: 62px; object-fit: contain; }
+.brand img { width: auto; height: 78px; object-fit: contain; }
 .brand-text { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1; }
-.brand-name { font-family: var(--font-display); font-weight: 600; font-size: 2.375rem; letter-spacing: 0.01em; color: var(--copper-600); }
-.brand-sub { font-size: 0.875rem; letter-spacing: 0.26em; color: var(--sage-700); margin-top: 6px; font-weight: 700; }
+.brand-name { font-family: var(--font-display); font-weight: 600; font-size: 2.875rem; letter-spacing: 0.01em; color: var(--copper-600); }
+.brand-sub { display: none; font-size: 0.875rem; letter-spacing: 0.26em; color: var(--sage-700); margin-top: 6px; font-weight: 700; }
 
 .main-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(1rem, 2.2vw, 2rem); }
 .main-nav a { color: var(--ink); text-decoration: none; font-weight: 500; padding-block: var(--s-2); border-bottom: 1.5px solid transparent; white-space: nowrap; }
@@ -390,12 +390,12 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
 .site-header .btn { white-space: nowrap; }
 @media (min-width: 1001px) and (max-width: 1180px) {
   .main-nav ul { gap: 1rem; }
-  .brand img { height: 56px; }
-  .brand-name { font-size: 2rem; }
+  .brand img { height: 68px; }
+  .brand-name { font-size: 2.5rem; }
   .brand-sub { font-size: 0.75rem; letter-spacing: 0.2em; }
 }
 @media (max-width: 1000px) {
-  :root { --header-h: 76px; }
+  :root { --header-h: 88px; }
   .brand img { height: 56px; }
   .nav-toggle { display: inline-flex; }
   .main-nav {
@@ -439,8 +439,8 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
   .utility-bar { font-size: 0.75rem; }
   .utility-bar a[data-tel] { display: none; }        /* the bottom bar already offers "Anrufen" */
   .site-header .btn--primary { display: none; }      /* the bottom bar already offers "Termin" */
-  .brand img { width: auto; height: 46px; }
-  .brand-name { font-size: 1.875rem; }
+  .brand img { width: auto; height: 64px; }
+  .brand-name { font-size: 2.375rem; }
   .brand-sub { display: none; }                     /* mobile: logo + KiezVet only */
   :root { --header-h: 88px; }
   .site-header .container { position: relative; justify-content: center; }
