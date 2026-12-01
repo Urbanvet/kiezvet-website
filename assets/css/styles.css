@@ -442,6 +442,12 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
   .brand img { width: auto; height: 46px; }
   .brand-name { font-size: 1.875rem; }
   .brand-sub { display: none; }                     /* mobile: logo + KiezVet only */
+  :root { --header-h: 88px; }
+  .site-header .container { position: relative; justify-content: center; }
+  .brand { margin: 0 auto; gap: 10px; }
+  .brand img { height: 70px; }
+  .brand-name { font-size: 2.5rem; }
+  .nav-toggle { position: absolute; right: var(--gutter); top: 50%; transform: translateY(-50%); }
   .hero-copy { text-align: center; align-items: center; }
   .hero-copy .btn-row { justify-content: center; flex-direction: column; align-items: stretch; width: 100%; max-width: 340px; }
   .hero-copy .trust-row { flex-direction: column; align-items: center; width: 100%; }
