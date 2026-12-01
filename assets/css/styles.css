@@ -524,3 +524,6 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
 .author-box { display: flex; gap: var(--s-4); align-items: center; border-top: 1px solid var(--line); padding-top: var(--s-5); margin-top: var(--s-4); }
 .author-box img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 59% 30%; flex-shrink: 0; }
 .post-media picture img { width: 100%; height: 100%; object-fit: cover; }
+
+.em-box--primary .em-link { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.notice-band .body a { color: var(--copper-700); font-weight: 600; }
