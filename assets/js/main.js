@@ -123,7 +123,7 @@
   function renderHoursTables(today) {
     document.querySelectorAll("[data-hours-table]").forEach(function (table) {
       if (CFG.byAppointment) {
-        table.innerHTML = '<div class="hours-row"><span>' + TEXT.appts + '</span><span>' + TEXT.byArrangement + '</span></div>' +
+        table.innerHTML = '<div class="hours-row"><span>' + TEXT.appts + ' ' + TEXT.byArrangement + '</span></div>' +
           '<div class="hours-row"><span>' + TEXT.online + '</span><a href="' + TEXT.bookHref + '">' + TEXT.book + '</a></div>' +
           '<div class="hours-row"><span>' + TEXT.phone + '</span><a href="tel:' + CFG.phone.tel + '">' + CFG.phone.display + '</a></div>';
         return;
