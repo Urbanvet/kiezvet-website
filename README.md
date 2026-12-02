@@ -137,3 +137,5 @@ Fonts: Cormorant Garamond (headings), Manrope (text). Spacing on an 8px scale.
 | ≤ 360px | Smaller side margins, two-column time slots |
 
 Tested at 320, 375, 414, 768, 1024, 1280, 1440 and 1920px: no horizontal scrolling, tap targets at least 40px.
+
+<!-- Cookie banner + Consent Mode: assets/js/consent.js (Dec 2026) -->
