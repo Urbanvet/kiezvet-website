@@ -1,14 +1,20 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KR8BB8W4');</script>
+  <!-- Google Consent Mode v2: everything denied until the visitor accepts in the cookie banner.
+       Google Tag Manager (GTM-KR8BB8W4) is loaded only after consent (assets/js/consent.js). -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied', functionality_storage:'granted', security_storage:'granted'});
     gtag('js', new Date());
+    window.kvLoadGTM = function () {
+      if (window.kvGTM) return; window.kvGTM = true;
+      (function(w,d,s,l,i){w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KR8BB8W4');
+    };
+    try { var kvc = JSON.parse(localStorage.getItem('kv-consent') || 'null');
+      if (kvc && kvc.v === 1 && kvc.ads) { gtag('consent', 'update', {ad_storage:'granted', ad_user_data:'granted', ad_personalization:'granted'}); kvLoadGTM(); } } catch (e) {}
   </script>
-  <!-- End Google Tag Manager -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Datenschutz – KiezVet Tierarztpraxis</title>
@@ -30,13 +36,10 @@
   <link rel="icon" href="assets/img/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/manrope-normal-2.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/fonts.css?v=20261201l">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261201l">
+  <link rel="stylesheet" href="assets/css/fonts.css?v=20261202a">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261202a">
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KR8BB8W4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
 <a class="skip-link" href="#main">Zum Inhalt springen</a>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
@@ -92,7 +95,7 @@
     <h2>2. Das Wichtigste in Kürze</h2>
     <ul>
       <li>Beim Aufruf der Website verarbeitet unser Hosting-Anbieter technisch notwendige Zugriffsdaten.</li>
-      <li>Wir selbst setzen keine Cookies, kein Tracking und keine Analyse- oder Werbedienste ein.</li>
+      <li>Google Tag Manager und Google Ads setzen wir nur ein, wenn Sie im Cookie-Banner zustimmen. Ohne Ihre Zustimmung wird kein Skript von Google geladen und es werden keine Daten an Google übertragen.</li>
       <li>Auf der Seite „Termin buchen“ ist der Buchungskalender von termin.vet eingebunden.</li>
       <li>Wenn Sie uns kontaktieren, einen Termin buchen oder Ihr Tier behandeln lassen, verarbeiten wir die dafür nötigen Angaben.</li>
     </ul>
@@ -101,24 +104,41 @@
     <p>Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO). Wir selbst erhalten keine Zugriffsprotokolle und werten diese Daten nicht aus. Dabei können Daten in die USA übermittelt werden. GitHub nimmt nach eigenen Angaben am EU-US Data Privacy Framework teil, für das die EU-Kommission einen Angemessenheitsbeschluss erlassen hat (Art. 45 DSGVO). Mehr dazu in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
     <h2>4. SSL/TLS-Verschlüsselung</h2>
     <p>Diese Website nutzt aus Sicherheitsgründen eine SSL/TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an „https://“ in der Adresszeile und am Schloss-Symbol Ihres Browsers.</p>
-    <h2>5. Keine Cookies, kein Tracking</h2>
-    <p>Diese Website setzt selbst keine Cookies und verwendet keine Analyse-, Tracking- oder Werbedienste. Deshalb gibt es auch kein Cookie-Banner. Zum eingebundenen Buchungskalender siehe Abschnitt 7.</p>
-    <h2>6. Schriftarten</h2>
+    <h2>5. Cookie-Banner und Einwilligung</h2>
+    <p>Beim ersten Besuch fragt Sie ein Banner, ob Sie dem Einsatz von Google Ads (siehe Abschnitt 6) zustimmen. Sie können zustimmen oder ablehnen; beide Möglichkeiten sind gleichwertig. Ihre Entscheidung speichern wir zusammen mit Datum und Uhrzeit im lokalen Speicher (Local Storage) Ihres Browsers unter dem Namen <code>kv-consent</code>, damit das Banner nicht bei jedem Besuch erneut erscheint. Diese Angabe bleibt auf Ihrem Gerät und wird nicht an uns oder Dritte übertragen. Sie bleibt gespeichert, bis Sie sie ändern oder die Websitedaten in Ihrem Browser löschen.</p>
+    <p>Rechtsgrundlage für das Speichern Ihrer Auswahl ist § 25 Abs. 2 Nr. 2 TDDDG, da es für das Einholen und Beachten Ihrer Einwilligung unbedingt erforderlich ist, sowie unsere Pflicht, Einwilligungen beachten und nachweisen zu können (Art. 6 Abs. 1 lit. c in Verbindung mit Art. 7 Abs. 1 DSGVO).</p>
+    <p><strong>Auswahl ändern oder Einwilligung widerrufen:</strong> Sie können Ihre Entscheidung jederzeit mit Wirkung für die Zukunft ändern, über „Cookie-Einstellungen“ unten auf jeder Seite oder direkt hier:</p>
+    <p><button type="button" class="btn btn--secondary" data-cookie-settings>Cookie-Einstellungen öffnen</button></p>
+    <h2>6. Google-Dienste (nur mit Ihrer Einwilligung)</h2>
+    <p>Die folgenden Dienste setzen wir nur ein, wenn Sie im Cookie-Banner zugestimmt haben. Vorher wird kein Skript von Google geladen und es werden keine Daten an Google übertragen. Anbieter ist jeweils die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“).</p>
+    <p>Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie können sie jederzeit über die Cookie-Einstellungen widerrufen. Die bis dahin erfolgte Verarbeitung bleibt rechtmäßig.</p>
+    <p><strong>Übermittlung in Drittländer:</strong> Google verarbeitet Daten auch auf Servern außerhalb der EU, insbesondere in den USA. Die Google LLC ist unter dem EU-US Data Privacy Framework zertifiziert, für das ein Angemessenheitsbeschluss der EU-Kommission besteht (Art. 45 DSGVO). Für Übermittlungen in andere Drittländer nutzt Google die EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO).</p>
+    <h3>Google Tag Manager</h3>
+    <p>Mit dem Google Tag Manager binden wir die unten genannten Google-Ads-Funktionen ein und steuern, wann sie ausgelöst werden. Der Tag Manager selbst setzt keine Cookies und erstellt keine Nutzerprofile. Beim Laden wird jedoch Ihre IP-Adresse an Google übermittelt. Deshalb laden wir ihn erst nach Ihrer Zustimmung.</p>
+    <h3>Google Ads und Conversion-Tracking</h3>
+    <p>Wir werben mit Anzeigen bei Google. Um den Erfolg dieser Anzeigen zu messen, nutzen wir das Conversion-Tracking von Google Ads. Sind Sie über eine unserer Anzeigen auf die Website gekommen und klicken Sie hier auf unsere Telefonnummer oder senden Sie das Kontaktformular ab, erfährt Google, dass die Anzeige zu einer Kontaktaufnahme geführt hat. Wir sehen nur zusammengefasste Zahlen, etwa wie viele Kontaktaufnahmen über Anzeigen zustande kamen, und können daraus keine einzelnen Personen erkennen.</p>
+    <p>Dafür werden Cookies wie <code>_gcl_au</code> und <code>_gcl_aw</code> (jeweils 90 Tage) gesetzt, in denen eine Kennung des Anzeigenklicks gespeichert wird (Conversion Linker).</p>
+    <h3>Google Ads Remarketing</h3>
+    <p>Mit Remarketing können wir Menschen, die unsere Website besucht haben, später auf anderen Websites und in Google-Diensten Anzeigen von KiezVet zeigen. Dazu setzt Google Cookies, auch auf der Domain doubleclick.net (zum Beispiel <code>IDE</code> oder <code>test_cookie</code>), und bildet pseudonyme Zielgruppen. Sind Sie bei Google angemeldet, kann Google Ihren Besuch je nach Ihren Kontoeinstellungen mit Ihrem Google-Konto verknüpfen. Personalisierte Werbung können Sie zusätzlich unter <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">myadcenter.google.com</a> abschalten.</p>
+    <p>Für Google Ads (Conversion-Tracking und Remarketing) ist Google neben uns eigenständig verantwortlich. Mehr dazu: <a href="https://policies.google.com/technologies/ads?hl=de" target="_blank" rel="noopener noreferrer">Wie Google Cookies in der Werbung verwendet</a> und <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.</p>
+    <h3>Google Consent Mode</h3>
+    <p>Wir nutzen den Consent Mode von Google. Solange Sie nicht zugestimmt haben, ist für alle Google-Zwecke „abgelehnt“ eingestellt und der Tag Manager wird nicht geladen. Erst nach Ihrer Zustimmung teilen wir Google mit, dass Werbe-Cookies und Werbedaten verwendet werden dürfen. Widerrufen Sie Ihre Einwilligung, stellen wir wieder auf „abgelehnt“ um und löschen die Google-Ads-Cookies auf unserer Domain.</p>
+    <h2>7. Schriftarten</h2>
     <p>Die Schriftarten dieser Website werden von unserem eigenen Server geladen. Es wird keine Verbindung zu Google Fonts oder anderen Schriftanbietern aufgebaut.</p>
-    <h2>7. Online-Terminbuchung über termin.vet</h2>
+    <h2>8. Online-Terminbuchung über termin.vet</h2>
     <p>Für die Online-Terminbuchung nutzen wir termin.vet, einen Dienst der vetpraxis.de GmbH &amp; Co. KG, Dorfstr. 15, 84069 Schierling. Auf der Seite „Termin buchen“ ist der Buchungskalender von termin.vet direkt eingebunden. Beim Aufruf dieser Seite wird eine Verbindung zu den Servern von termin.vet aufgebaut; dabei werden technisch notwendige Daten wie Ihre IP-Adresse übertragen. Auf allen anderen Seiten wird termin.vet nicht geladen. Innerhalb des eingebundenen Kalenders kann termin.vet für die Buchung technisch notwendige Cookies oder ähnliche Techniken einsetzen.</p>
     <p>termin.vet verarbeitet in unserem Auftrag die Angaben, die Sie für die Buchung machen, etwa Name, Kontaktdaten, Angaben zu Ihrem Tier und den gewünschten Termin. Rechtsgrundlage ist die Vereinbarung und Durchführung der Behandlung (Art. 6 Abs. 1 lit. b DSGVO); für die Einbindung des Kalenders unser berechtigtes Interesse an einer einfachen Terminbuchung (Art. 6 Abs. 1 lit. f DSGVO). Für die Buchung gelten ergänzend die Datenschutzhinweise von termin.vet.</p>
-    <h2>8. Kontakt per Telefon, E-Mail oder Kontaktformular</h2>
+    <h2>9. Kontakt per Telefon, E-Mail oder Kontaktformular</h2>
     <p>Wenn Sie uns anrufen, schreiben oder das Kontaktformular nutzen, verarbeiten wir Ihre Angaben (zum Beispiel Name, Telefonnummer, E-Mail-Adresse und Ihr Anliegen), um Ihre Anfrage zu beantworten. Geht es um eine Behandlung oder einen Termin, ist Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO, sonst unser berechtigtes Interesse an der Beantwortung Ihrer Anfrage (Art. 6 Abs. 1 lit. f DSGVO). Wir löschen die Daten, sobald sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
     <p><strong>Bewerbungen:</strong> Schicken Sie uns eine Bewerbung, verarbeiten wir Ihre Unterlagen ausschließlich für das Bewerbungsverfahren (§ 26 BDSG, Art. 6 Abs. 1 lit. b DSGVO). Kommt keine Anstellung zustande, löschen wir sie spätestens sechs Monate nach Abschluss des Verfahrens.</p>
-    <h2>9. Links zu anderen Websites</h2>
+    <h2>10. Links zu anderen Websites</h2>
     <p>Diese Website enthält Links, zum Beispiel zu Google Maps, zur Tierärztekammer Berlin oder zu urbanvet.de. Inhalte dieser Anbieter werden nicht eingebettet. Erst wenn Sie einen Link anklicken, verlassen Sie unsere Website; dann gelten die Datenschutzhinweise des jeweiligen Anbieters.</p>
-    <h2>10. Daten im Rahmen der tierärztlichen Behandlung</h2>
+    <h2>11. Daten im Rahmen der tierärztlichen Behandlung</h2>
     <p>Für die Behandlung Ihres Tieres verarbeiten wir Ihre Kontaktdaten, Angaben zu Ihrem Tier (zum Beispiel Vorgeschichte, Befunde, Diagnosen, Behandlungen, Arzneimittel und Impfungen) sowie Abrechnungsdaten.</p>
     <p>Rechtsgrundlage ist der Behandlungsvertrag (Art. 6 Abs. 1 lit. b DSGVO). Soweit uns das Gesetz Dokumentations- und Aufbewahrungspflichten auferlegt, etwa das tierärztliche Berufsrecht, das Tierarzneimittelrecht oder das Handels- und Steuerrecht, ist Rechtsgrundlage Art. 6 Abs. 1 lit. c DSGVO.</p>
     <p><strong>Empfänger:</strong> Wir geben Daten nur weiter, wenn es für Behandlung oder Abrechnung erforderlich ist, wir gesetzlich dazu verpflichtet sind oder Sie es wünschen. Empfänger können sein: Untersuchungslabore, mitbehandelnde oder überweisende Tierärztinnen, Tierärzte und Tierkliniken, Zahlungs- und Abrechnungsdienstleister, unsere Steuerberatung, Behörden im Rahmen gesetzlicher Meldepflichten sowie auf Ihren Wunsch Ihre Tierkrankenversicherung.</p>
     <p><strong>Speicherdauer:</strong> Wir speichern diese Daten, solange es für die Behandlung erforderlich ist, und darüber hinaus für die Dauer der gesetzlichen Aufbewahrungsfristen (je nach Unterlage in der Regel bis zu zehn Jahre).</p>
-    <h2>11. Ihre Rechte</h2>
+    <h2>12. Ihre Rechte</h2>
     <p>Sie haben das Recht auf:</p>
     <ul>
       <li>Auskunft über die zu Ihrer Person gespeicherten Daten (Art. 15 DSGVO)</li>
@@ -133,11 +153,11 @@
       <p>Verarbeiten wir Daten auf Grundlage unseres berechtigten Interesses (Art. 6 Abs. 1 lit. f DSGVO), können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe nachweisen, die Ihre Interessen überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.</p>
     </div>
     <p><strong>Beschwerderecht:</strong> Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Für uns zuständig ist die Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59-61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de/" target="_blank" rel="noopener noreferrer">datenschutz-berlin.de</a>.</p>
-    <h2>12. Bereitstellung von Daten und automatisierte Entscheidungen</h2>
+    <h2>13. Bereitstellung von Daten und automatisierte Entscheidungen</h2>
     <p>Sie können diese Website nutzen, ohne selbst Angaben zu Ihrer Person zu machen. Für eine Behandlung benötigen wir die dafür erforderlichen Angaben, ohne sie können wir den Behandlungsvertrag nicht durchführen. Eine automatisierte Entscheidungsfindung im Sinne von Art. 22 DSGVO findet nicht statt.</p>
-    <h2>13. Änderungen</h2>
+    <h2>14. Änderungen</h2>
     <p>Wir passen diese Datenschutzerklärung an, wenn sich unsere Website, die eingesetzten Dienste oder die Rechtslage ändern. Es gilt die jeweils hier veröffentlichte Fassung.</p>
-    <p class="small muted">Stand: November 2026</p>
+    <p class="small muted">Stand: Dezember 2026</p>
   </div>
 </section>
 </main>
@@ -181,6 +201,7 @@
       <span>© <span data-year>2026</span> KiezVet. Alle Rechte vorbehalten.</span>
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>
+      <a href="#cookie-einstellungen" data-cookie-settings>Cookie-Einstellungen</a>
     </div>
   </div>
 </footer>
@@ -190,7 +211,8 @@
   <a class="is-alert" href="notfall.html"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>Notfall</a>
 </nav>
 
-<script src="assets/js/config.js?v=20261201l" defer></script>
-<script src="assets/js/main.js?v=20261201l" defer></script>
+<script src="assets/js/config.js?v=20261202a" defer></script>
+<script src="assets/js/main.js?v=20261202a" defer></script>
+<script src="assets/js/consent.js?v=20261202a" defer></script>
 </body>
 </html>
