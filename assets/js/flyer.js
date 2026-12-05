@@ -1,10 +1,12 @@
 /* Event pop-up: Weihnachtsfest & Eröffnungsparty, Sa 12.12.2026, 14–18 Uhr.
-   - Shown on every page load until the party ends (12.12.2026 18:00).
+   - Shown once per visit: on the first page someone opens (sessionStorage), again on a later visit.
+   - Never after the party ends (12.12.2026 18:00).
    - Waits until the cookie banner has been answered, so only one window is open at a time.
    - Closes via ✕, the "Schließen" button, a click on the dark background or Escape.
    To remove after the event: delete this file's <script> tag (or just let it expire). */
 (function () {
   "use strict";
+  var KEY = "kv-flyer-xmas26";
   var END = Date.UTC(2026, 11, 12, 17, 0, 0); // 12.12.2026 18:00 Berlin (UTC+1)
   if (Date.now() > END) return;
 
@@ -23,6 +25,9 @@
 
   function consentAnswered() { try { return !!window.localStorage.getItem("kv-consent"); } catch (e) { return true; } }
 
+  function seen() { try { return !!window.sessionStorage.getItem(KEY); } catch (e) { return false; } }
+  function markSeen() { try { window.sessionStorage.setItem(KEY, "1"); } catch (e) {} }
+
   var box, lastFocus;
   function close() {
     if (!box) return;
@@ -34,6 +39,8 @@
   function onKey(e) { if (e.key === "Escape") close(); }
 
   function show() {
+    if (seen()) return;
+    markSeen();
     var img = root + "assets/img/flyer-weihnachtsfest";
     lastFocus = document.activeElement;
     box = document.createElement("div");
