@@ -93,6 +93,7 @@
   }
   function hide() {
     if (box) box.hidden = true;
+    try { document.dispatchEvent(new Event("kv:consent-answered")); } catch (e) {}
     document.documentElement.classList.remove("has-consent-banner");
   }
 
