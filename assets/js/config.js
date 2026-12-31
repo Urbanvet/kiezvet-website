@@ -38,9 +38,12 @@ window.KIEZVET = {
     0: ["12:00", "20:00"]
   },
 
+  /** Days shown as emergency service (Notdienst) in the hours table. */
+  emergencyDays: [6, 0],
+
   /** Katzen-Sprechstunde: only cats in the practice during these times. [PLATZHALTER] */
   catHours: {
-    4: ["14:00", "16:00"]
+    4: ["10:00", "14:00"]
   },
 
   /** Length of one online booking slot in minutes. */
