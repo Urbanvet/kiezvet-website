@@ -100,13 +100,14 @@
 
   function renderStatus() {
     var s = practiceStatus();
+    var apptOnly = CFG.byAppointment && !CFG.showHours; // with an hours table, show open/closed from the hours
     document.querySelectorAll("[data-open-status]").forEach(function (el) {
-      el.textContent = CFG.byAppointment ? TEXT.byAppt : s.text;
+      el.textContent = apptOnly ? TEXT.byAppt : s.text;
       var wrap = el.closest(".status");
-      if (wrap) wrap.classList.toggle("is-closed", !CFG.byAppointment && !s.open);
+      if (wrap) wrap.classList.toggle("is-closed", !apptOnly && !s.open);
     });
     document.querySelectorAll("[data-open-chip]").forEach(function (el) {
-      if (CFG.byAppointment) {
+      if (apptOnly) {
         el.className = "chip chip--open";
         el.innerHTML = '<span class="dot" aria-hidden="true"></span>' + TEXT.byAppt;
         return;
