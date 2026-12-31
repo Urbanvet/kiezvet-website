@@ -564,3 +564,6 @@ details.faq[open] summary { margin-bottom: var(--s-3); }
 .has-flyer, .has-flyer body { overflow: hidden; }
 @keyframes flyer-in { from { opacity: 0; } to { opacity: 1; } }
 @media (max-width: 700px) { .flyer { padding: 16px 14px; } .flyer-x { top: -10px; right: -6px; } }
+.hours-note { font-weight: 600; color: var(--ink); }
+.hours-note a { font-weight: 600; }
+.hours-row > span:last-child { white-space: nowrap; }
