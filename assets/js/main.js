@@ -18,16 +18,16 @@
     byAppt: "By appointment", openNow: "Open now · until ", closedNow: "Currently closed", closed: "Closed",
     opensToday: "Closed · opens today at ", opensTomorrow: "Closed · opens tomorrow at ", opens: "Closed · opens ", at: " at ", uhr: "",
     open: "Open now", today: " (today)", closedDay: "closed",
-    appts: "Appointments", byArrangement: "by arrangement", online: "Online", book: "Book an appointment", phone: "Phone", bookHref: "book.html",
-    catDay: function (d) { return d + "s by appointment"; },
+    appts: "Appointments", byArrangement: "by arrangement", emergency: "Emergency service", online: "Online", book: "Book an appointment", phone: "Phone", bookHref: "book.html",
+    catDay: function (d, h) { return d + " " + h[0] + "–" + h[1] + ", by appointment"; },
     required: "Please fill in this field.", privacy: "Please confirm the privacy notice.",
     email: "Please enter a complete email address, e.g. name@example.com", tel: "Please enter a valid phone number.", sending: "Opening your email …"
   } : {
     byAppt: "Nach Terminvereinbarung", openNow: "Jetzt geöffnet · heute bis ", closedNow: "Derzeit geschlossen", closed: "Geschlossen",
     opensToday: "Geschlossen · öffnet heute um ", opensTomorrow: "Geschlossen · öffnet morgen um ", opens: "Geschlossen · öffnet ", at: " um ", uhr: " Uhr",
     open: "Jetzt geöffnet", today: " (heute)", closedDay: "geschlossen",
-    appts: "Termine", byArrangement: "nach Vereinbarung", online: "Online", book: "Termin buchen", phone: "Telefon", bookHref: "termin.html",
-    catDay: function (d) { return d + "s nach Vereinbarung"; },
+    appts: "Termine", byArrangement: "nach Vereinbarung", emergency: "Notdienst", online: "Online", book: "Termin buchen", phone: "Telefon", bookHref: "termin.html",
+    catDay: function (d, h) { return d + " " + h[0] + "–" + h[1] + " Uhr nach Terminvereinbarung"; },
     required: "Bitte füllen Sie dieses Feld aus.", privacy: "Bitte bestätigen Sie die Datenschutzhinweise.",
     email: "Bitte eine vollständige E-Mail-Adresse eingeben, z. B. name@beispiel.de", tel: "Bitte eine gültige Telefonnummer eingeben.", sending: "E-Mail wird geöffnet …"
   };
@@ -137,6 +137,12 @@
         name.textContent = DAY_NAMES[d] + (d === today ? TEXT.today : "");
         var time = document.createElement("span");
         time.textContent = h ? h[0] + " – " + h[1] + TEXT.uhr : TEXT.closedDay;
+        if (h && (CFG.emergencyDays || []).indexOf(d) !== -1) {
+          var tag = document.createElement("span");
+          tag.className = "hours-tag";
+          tag.textContent = TEXT.emergency;
+          name.appendChild(tag);
+        }
         row.append(name, time);
         table.appendChild(row);
       });
@@ -149,7 +155,7 @@
     });
     document.querySelectorAll("[data-cat-hours]").forEach(function (el) {
       var list = Object.keys(CFG.catHours).map(function (d) {
-        return CFG.byAppointment ? TEXT.catDay(DAY_NAMES[d])
+        return CFG.byAppointment ? TEXT.catDay(DAY_NAMES[d], CFG.catHours[d])
           : DAY_NAMES[d] + " " + CFG.catHours[d][0] + "–" + CFG.catHours[d][1] + TEXT.uhr;
       });
       el.textContent = list.join(" · ");
