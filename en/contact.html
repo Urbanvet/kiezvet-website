@@ -39,7 +39,7 @@
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/manrope-normal-2.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/css/fonts.css?v=20261202a">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261202a">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261231a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,9 +70,31 @@
   ],
   "sameAs": [
     "https://urbanvet.de"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "10:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "12:00",
+      "closes": "20:00"
+    }
   ]
 }
-  </script>
+</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -157,9 +179,14 @@
       </ul>
       <h2 style="font-size:2rem">Appointments</h2>
       <div class="hours" data-hours-table>
-        <div class="hours-row"><span>Appointments by arrangement</span></div>
-        <div class="hours-row"><span>Online</span><a href="book.html">Book an appointment</a></div>
-        <div class="hours-row"><span>Phone</span><a href="tel:+4915566909223">0155 6690 9223</a></div>
+        <div class="hours-row"><span>Monday</span><span>10:00 – 18:00</span></div>
+        <div class="hours-row"><span>Tuesday</span><span>closed</span></div>
+        <div class="hours-row"><span>Wednesday</span><span>10:00 – 18:00</span></div>
+        <div class="hours-row"><span>Thursday</span><span>10:00 – 18:00</span></div>
+        <div class="hours-row"><span>Friday</span><span>10:00 – 18:00</span></div>
+        <div class="hours-row"><span>Saturday</span><span>12:00 – 20:00</span></div>
+        <div class="hours-row"><span>Sunday</span><span>12:00 – 20:00</span></div>
+        <div class="hours-row hours-note"><span>Appointments by arrangement</span><a href="book.html">Book an appointment</a></div>
       </div>
       <p class="small muted"><strong style="color:var(--ink)">Cat consultation:</strong> <span data-cat-hours>Thursdays by appointment</span></p>
       <h2 style="font-size:2rem">Getting here</h2>
@@ -243,8 +270,8 @@
   <a class="is-alert" href="emergency.html"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>Emergency</a>
 </nav>
 
-<script src="../assets/js/config.js?v=20261202a" defer></script>
-<script src="../assets/js/main.js?v=20261202a" defer></script>
+<script src="../assets/js/config.js?v=20261231a" defer></script>
+<script src="../assets/js/main.js?v=20261231a" defer></script>
 <script src="../assets/js/consent.js?v=20261205a" defer></script>
 <script src="../assets/js/flyer.js?v=20261205c" defer></script>
 </body>

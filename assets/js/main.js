@@ -122,7 +122,7 @@
 
   function renderHoursTables(today) {
     document.querySelectorAll("[data-hours-table]").forEach(function (table) {
-      if (CFG.byAppointment) {
+      if (CFG.byAppointment && !CFG.showHours) {
         table.innerHTML = '<div class="hours-row"><span>' + TEXT.appts + ' ' + TEXT.byArrangement + '</span></div>' +
           '<div class="hours-row"><span>' + TEXT.online + '</span><a href="' + TEXT.bookHref + '">' + TEXT.book + '</a></div>' +
           '<div class="hours-row"><span>' + TEXT.phone + '</span><a href="tel:' + CFG.phone.tel + '">' + CFG.phone.display + '</a></div>';
@@ -140,6 +140,12 @@
         row.append(name, time);
         table.appendChild(row);
       });
+      if (CFG.byAppointment) {
+        var note = document.createElement("div");
+        note.className = "hours-row hours-note";
+        note.innerHTML = '<span>' + TEXT.appts + ' ' + TEXT.byArrangement + '</span><a href="' + TEXT.bookHref + '">' + TEXT.book + '</a>';
+        table.appendChild(note);
+      }
     });
     document.querySelectorAll("[data-cat-hours]").forEach(function (el) {
       var list = Object.keys(CFG.catHours).map(function (d) {
